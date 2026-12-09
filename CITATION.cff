@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "When Static Latency Models Fail: Characterizing Cloud RAID-6 Recovery and Controller Performance"
+authors:
+  - family-names: Shreyas
+    given-names: Aniruddh
+    affiliation: "RV College of Engineering"
+  - family-names: Rai
+    given-names: Aryan
+    affiliation: "RV College of Engineering"
+    orcid: "https://orcid.org/0009-0003-7286-8116"
+  - family-names: Prabhu
+    given-names: Aakarsh
+    affiliation: "RV College of Engineering"
+  - family-names: Rajesh
+    given-names: Aditi
+    affiliation: "RV College of Engineering"
+  - family-names: Shettar
+    given-names: Rajashree
+    affiliation: "RV College of Engineering"
+    email: rajashreeshettar@rvce.edu.in
+preferred-citation:
+  type: article
+  title: "When Static Latency Models Fail: Characterizing Cloud RAID-6 Recovery and Controller Performance"
+  authors:
+    - family-names: Shreyas
+      given-names: Aniruddh
+    - family-names: Rai
+      given-names: Aryan
+    - family-names: Prabhu
+      given-names: Aakarsh
+    - family-names: Rajesh
+      given-names: Aditi
+    - family-names: Shettar
+      given-names: Rajashree
+  journal: "IEEE Access"
+  year: 2026
+  volume: 14
+  doi: "10.1109/ACCESS.2026.DOI"
+repository-code: "https://github.com/anrd30/ISM-EL"
+license: MIT

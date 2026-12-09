@@ -1,0 +1,5 @@
+[Realtime seed=150 storm=1 fixed_2     ] steps=42 wall=1279s done=True cost=71.0 lat=112.3ms (sim=24.7) reb=1.97MB/s viols=4
+[Realtime seed=150 storm=1 fixed_12    ] steps=11 wall=337s done=True cost=77.4 lat=434.3ms (sim=89.3) reb=7.00MB/s viols=5
+[Realtime seed=150 storm=1 md_adaptive ] steps=9 wall=273s done=True cost=0.9 lat=70.2ms (sim=65.7) reb=9.21MB/s viols=0
+[Realtime seed=150 storm=1 static_rule ] steps=11 wall=339s done=True cost=81.2 lat=486.3ms (sim=80.7) reb=7.48MB/s viols=5
+[Realtime seed=150 storm=1 online_drift] steps=20 wall=609s done=True cost=49.5 lat=165.4ms (sim=44.9) reb=4.13MB/s viols=3

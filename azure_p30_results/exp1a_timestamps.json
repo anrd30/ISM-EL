@@ -1,0 +1,9 @@
+{
+  "burn_start_utc": "2026-12-05T09:47:16Z",
+  "burn_end_utc": "2026-12-05T09:57:26Z",
+  "cooldown_5m_idle_start_utc": "2026-12-05T09:57:26Z",
+  "cooldown_5m_probe_start_utc": "2026-12-05T10:02:26Z",
+  "cooldown_15m_idle_start_utc": "2026-12-05T10:04:32Z",
+  "cooldown_15m_probe_start_utc": "2026-12-05T10:19:32Z",
+  "exp1a_end_utc": "2026-12-05T10:21:37Z"
+}

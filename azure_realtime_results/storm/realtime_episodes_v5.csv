@@ -1,0 +1,6 @@
+seed,profile,storm,policy,order_idx,part_gb,steps,wall_s,completed_physical,end_pct,total_cost,viols,viol_pct,mean_lat_phys_ms,mean_p99_phys_ms,mean_sim_pred_ms,mean_rebuilt_mbps
+150,trace,1,fixed_2,0,2.5,42,1279.5,True,100.0,71.012,4,9.5,112.35,479.03,24.75,1.97
+150,trace,1,fixed_12,1,2.5,11,337.4,True,100.0,77.39,5,45.5,434.34,1087.37,89.27,7.0
+150,trace,1,md_adaptive,2,2.5,9,273.1,True,100.0,0.9,0,0.0,70.17,271.23,65.72,9.21
+150,trace,1,static_rule,3,2.5,11,338.8,True,100.0,81.173,5,45.5,486.28,1315.49,80.68,7.48
+150,trace,1,online_drift,4,2.5,20,609.4,True,100.0,49.465,3,15.0,165.44,569.48,44.92,4.13

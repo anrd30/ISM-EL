@@ -1,0 +1,10 @@
+[Realtime seed=119 storm=0 fixed_2     ] steps=42 wall=1270s done=True cost=4.2 lat=7.8ms (sim=25.5) reb=1.98MB/s viols=0
+[Realtime seed=119 storm=0 fixed_12    ] steps=7 wall=212s done=True cost=0.7 lat=21.9ms (sim=91.6) reb=10.29MB/s viols=0
+[Realtime seed=119 storm=0 md_adaptive ] steps=4 wall=121s done=True cost=0.4 lat=47.6ms (sim=89.3) reb=17.96MB/s viols=0
+[Realtime seed=119 storm=0 static_rule ] steps=6 wall=182s done=True cost=0.6 lat=29.3ms (sim=95.4) reb=12.88MB/s viols=0
+[Realtime seed=119 storm=0 online_drift] steps=6 wall=182s done=True cost=0.6 lat=28.7ms (sim=95.3) reb=12.90MB/s viols=0
+[Realtime seed=131 storm=0 online_drift] steps=7 wall=213s done=True cost=0.8 lat=63.8ms (sim=133.9) reb=11.82MB/s viols=0
+[Realtime seed=131 storm=0 static_rule ] steps=7 wall=212s done=True cost=0.8 lat=90.8ms (sim=134.5) reb=11.86MB/s viols=0
+[Realtime seed=131 storm=0 md_adaptive ] steps=5 wall=152s done=True cost=0.5 lat=108.1ms (sim=133.4) reb=16.46MB/s viols=0
+[Realtime seed=131 storm=0 fixed_12    ] steps=7 wall=213s done=True cost=0.7 lat=59.7ms (sim=128.6) reb=10.22MB/s viols=0
+[Realtime seed=131 storm=0 fixed_2     ] steps=39 wall=1181s done=True cost=3.9 lat=20.8ms (sim=25.7) reb=2.13MB/s viols=0
